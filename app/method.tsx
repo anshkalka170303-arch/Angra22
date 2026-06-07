@@ -276,13 +276,6 @@ export default function MethodSection() {
 
       </div>
 
-      {/* keyframe for progress bar */}
-      <style>{`
-        @keyframes progress {
-          from { width: 0% }
-          to   { width: 100% }
-        }
-      `}</style>
     </section>
   );
 }
